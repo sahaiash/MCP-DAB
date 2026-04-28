@@ -1,0 +1,8 @@
+# Secrets — never commit
+.env
+
+# Node (in case anyone adds it later)
+node_modules/
+
+# Build / temp
+*.log
